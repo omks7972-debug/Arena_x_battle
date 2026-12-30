@@ -29,8 +29,7 @@ jobs:
           echo "dependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }" >> settings.gradle
           echo "rootProject.name='ArenaXBattle'; include ':app'" >> settings.gradle
 
-          echo "plugins { id 'com.android.application' version '8.7.3' }" > build.gradle
-
+          echo "plugins { id 'com.android.application' version '8.7.3' apply false }" > build.gradle
           cat > app/build.gradle <<'EOF'
           plugins { id 'com.android.application' }
           android {
